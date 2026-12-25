@@ -4,7 +4,9 @@ Aplicativo Android (Kotlin + Jetpack Compose + Material 3) para **traduzir com �
 
 ## Baixar o APK
 
-Acesse a aba **[Releases](../../releases/latest)** deste repositório pelo navegador do seu celular Android e baixe o arquivo **`ToqueTraduz.apk`**.
+Clique diretamente aqui pelo navegador do seu celular Android para baixar o APK (**68 MB**, Android 7.0+):
+
+👉 **[Baixar ToqueTraduz.apk (v1.0.0)](https://github.com/hamilton1981santos-svg/ToqueTraduz/raw/download/ToqueTraduz.apk)**
 
 ### Como instalar
 1. Baixe `ToqueTraduz.apk` no seu celular Android (Android 7.0+).
